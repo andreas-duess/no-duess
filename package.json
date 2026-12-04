@@ -1,0 +1,25 @@
+{
+  "name": "no-duess",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "How a no sounds across Europe: an interactive map.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "npm run build && wrangler dev",
+    "build-map": "node scripts/build-map.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.0",
+    "d3-geo": "^3.1.2",
+    "vite": "^6.2.0",
+    "wrangler": "^4.171.0"
+  }
+}
